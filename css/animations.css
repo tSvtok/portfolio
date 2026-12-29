@@ -1,5 +1,0 @@
-/* Motion */
-@keyframes blink { 50% { opacity: 0; } }
-
-.reveal { opacity: 0; transform: translateY(22px); transition: .8s; }
-.reveal.in { opacity: 1; transform: none; }

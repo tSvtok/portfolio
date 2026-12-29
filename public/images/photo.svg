@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="Hand-drawn doodle of Khadija smiling behind her laptop">
+  <rect width="600" height="750" fill="#0a0a10"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- wobbly inner frame -->
+    <path d="M34 36 Q300 28 566 36 Q574 300 566 714 Q300 722 34 714 Q26 380 34 36 Z" stroke="#8fd8ff" stroke-width="3" opacity="0.55"/>
+    <path d="M44 46 Q300 40 556 46" stroke="#8fd8ff" stroke-width="2" opacity="0.3"/>
+
+    <!-- sparkles -->
+    <g stroke="#ffe58a" stroke-width="3">
+      <path d="M108 128 l0 22 M97 139 l22 0"/>
+      <path d="M498 96 l0 18 M489 105 l18 0"/>
+    </g>
+    <g stroke="#b9a4ff" stroke-width="3">
+      <path d="M474 206 l0 14 M467 213 l14 0"/>
+    </g>
+
+    <!-- hair back -->
+    <path d="M186 360 Q150 210 300 186 Q448 200 418 360 Q436 470 470 560 L150 560 Q168 470 186 360 Z" stroke="#b9a4ff" stroke-width="5"/>
+
+    <!-- shoulders -->
+    <path d="M118 700 Q150 580 250 560 L350 560 Q452 580 486 700" stroke="#ff9ecf" stroke-width="5"/>
+
+    <!-- neck -->
+    <path d="M272 492 Q272 522 258 540 M328 492 Q328 522 342 540" stroke="#ff9ecf" stroke-width="5"/>
+
+    <!-- face -->
+    <path d="M204 352 Q200 486 300 502 Q400 486 396 352 Q392 240 300 236 Q208 240 204 352 Z" stroke="#ff9ecf" stroke-width="5"/>
+
+    <!-- fringe -->
+    <path d="M198 330 Q240 268 300 262 Q364 266 402 330" stroke="#b9a4ff" stroke-width="5"/>
+    <path d="M212 318 Q232 300 250 296 M352 296 Q372 300 390 318" stroke="#b9a4ff" stroke-width="4" opacity="0.8"/>
+
+    <!-- eyes -->
+    <path d="M246 362 Q262 350 278 362 M322 362 Q338 350 354 362" stroke="#9bffd8" stroke-width="5"/>
+    <circle cx="262" cy="372" r="4" fill="#9bffd8"/>
+    <circle cx="338" cy="372" r="4" fill="#9bffd8"/>
+
+    <!-- nose + smile -->
+    <path d="M298 384 Q292 404 302 410" stroke="#ff9ecf" stroke-width="4"/>
+    <path d="M266 440 Q300 468 334 440" stroke="#ff9ecf" stroke-width="5"/>
+    <path d="M222 416 Q230 420 236 416 M364 416 Q372 420 378 416" stroke="#ffe58a" stroke-width="4"/>
+
+    <!-- earrings -->
+    <circle cx="188" cy="406" r="10" stroke="#ffe58a" stroke-width="4"/>
+    <circle cx="412" cy="406" r="10" stroke="#ffe58a" stroke-width="4"/>
+
+    <!-- laptop -->
+    <path d="M84 722 L132 588 Q138 570 158 570 L442 570 Q462 570 468 588 L516 722 Z" fill="#050508" stroke="#9bffd8" stroke-width="5"/>
+    <path d="M168 606 H330" stroke="#ff9ecf" stroke-width="4"/>
+    <path d="M184 632 H392" stroke="#ffe58a" stroke-width="4"/>
+    <path d="M200 658 H318" stroke="#b9a4ff" stroke-width="4"/>
+    <path d="M214 684 H366" stroke="#8fd8ff" stroke-width="4"/>
+    <path d="M150 604 l8 8 M156 612 l8 -8" stroke="#9bffd8" stroke-width="4"/>
+
+    <!-- little heart -->
+    <path d="M470 520 q-14 -18 -28 -4 q-10 12 28 34 q38 -22 28 -34 q-14 -14 -28 4 Z" stroke="#ff9ecf" stroke-width="4" transform="translate(6 0) scale(0.72) translate(170 180)"/>
+  </g>
+</svg>
