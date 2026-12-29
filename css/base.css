@@ -1,0 +1,29 @@
+/* Reset + global elements */
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: env(safe-area-inset-top, 0px);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.65 var(--font-mono);
+  overflow-x: hidden;
+}
+
+h1 { font-size: clamp(40px, 9vw, 84px); line-height: 1.05; margin: 6px 0; font-weight: 700; }
+h1 .n { color: var(--pink); }
+h2 { font-size: clamp(26px, 5vw, 38px); margin: 0 0 50px; color: var(--lav); }
+h2::before { content: "// "; color: var(--dim); }
+h3 { margin: 0 0 6px; font-size: 22px; color: var(--c); }
+
+.btn { color: var(--mint); text-decoration: none; font-size: 20px; }
+.btn:hover { color: var(--sun); }
